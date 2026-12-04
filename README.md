@@ -1,6 +1,6 @@
 # Hey, I'm Nithin 👋
 
-I study Operations Research & Math. Currently on a gap year exploring reinforcement learning, computing & marketing.
+I study Operations Research at UC Berkeley. Currently on a gap year exploring reinforcement learning, computing & marketing.
 
 ---
 
