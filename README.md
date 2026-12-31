@@ -1,6 +1,6 @@
 # Hey, I'm Nithin 👋
 
-I study Operations Research at UC Berkeley. Currently on a gap year building in public, 0 → 500K+ impressions on [Twitter](https://x.com/nithinaru).
+I study Operations Research at UC Berkeley. Currently on a gap year building in public, 0 → 1M+ impressions on [Twitter](https://x.com/nithinaru).
 
 ---
 
